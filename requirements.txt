@@ -1,0 +1,7 @@
+matplotlib>=3.8
+numpy>=1.26
+pandas>=2.2
+requests>=2.32
+scikit-learn>=1.5
+streamlit>=1.44
+tensorflow>=2.16

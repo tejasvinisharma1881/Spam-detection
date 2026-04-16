@@ -1,0 +1,6 @@
+{
+  "max_vocab": 10000,
+  "max_len": 100,
+  "test_size": 0.2,
+  "random_state": 42
+}
